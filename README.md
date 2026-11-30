@@ -11,11 +11,17 @@ Olist connects small online sellers with shoppers across Brazil. Almost every or
 - **The picks hold up.** All five stay near the top however you weight demand, growth and delivery problems
 - **Late deliveries hurt reviews, not repeat buying.** Late orders get a 1 or 2 star review 57% of the time, against 10% for on-time ones
 
-![Five cities come out on top however the criteria are weighted](charts/01_launch_ranking.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/01_launch_ranking_dark.png">
+  <img alt="Five cities come out on top however the criteria are weighted" src="charts/01_launch_ranking.png">
+</picture>
 
 **How to read it:** I ranked the cities five different ways. Each bar shows how many of those five rankings put a city in the top 5. The blue cities are the picks.
 
-![Customers in these five cities wait up to 2.5x longer than in Sao Paulo](charts/02_delivery_gap.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/02_delivery_gap_dark.png">
+  <img alt="Customers in these five cities wait up to 2.5x longer than in Sao Paulo" src="charts/02_delivery_gap.png">
+</picture>
 
 ## What I'd do
 
@@ -74,7 +80,10 @@ That is the opportunity: customers in these cities already order a lot and keep 
 
 The ranking says where. This section asks whether it is worth doing, using every delivered order rather than city averages ([`sql/09_size_the_prize.sql`](sql/09_size_the_prize.sql)).
 
-![Reviews collapse once delivery passes three weeks](charts/03_reviews_by_delivery_time.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/03_reviews_by_delivery_time_dark.png">
+  <img alt="Reviews collapse once delivery passes three weeks" src="charts/03_reviews_by_delivery_time.png">
+</picture>
 
 **Same-state orders are cheaper, faster and better reviewed**
 
